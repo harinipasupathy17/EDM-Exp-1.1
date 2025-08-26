@@ -42,7 +42,7 @@ image
 ### OUTPUT
 ### NAME: HARINI P
 ### REGISTER NUMBER: 212224230082
-<img width="467" height="663" alt="Screenshot 2025-08-25 203058" src="https://github.com/user-attachments/assets/a138e072-5a97-482a-8245-6c586cb0350f" />
+<img width="612" height="853" alt="Screenshot 2025-08-26 175118" src="https://github.com/user-attachments/assets/dc0ee459-d36d-47f3-9b31-6e6526d62a6f" />
 
 
 # RESULT
